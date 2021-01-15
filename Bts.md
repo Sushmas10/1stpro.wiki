@@ -6,6 +6,6 @@ The group consists of seven members they are Kim Namjoon, Kim Soekjin, Min Yoong
 
 ![link](https://tse1.mm.bing.net/th?id=OIP.g4mFikQUoGQMAwPXa-uxSgHaEK&pid=Api&P=0&w=288&h=163)
 
-![link2](bts1.jpg)
 
+![link2](https://github.com/Sushmas10/1stpro/blob/main/bts1.jpg)
 
