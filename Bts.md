@@ -5,3 +5,5 @@ The group consists of seven members they are Kim Namjoon, Kim Soekjin, Min Yoong
 
 
 ![link](https://tse1.mm.bing.net/th?id=OIP.g4mFikQUoGQMAwPXa-uxSgHaEK&pid=Api&P=0&w=288&h=163)
+
+
