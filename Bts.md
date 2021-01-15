@@ -9,3 +9,13 @@ The group consists of seven members they are Kim Namjoon, Kim Soekjin, Min Yoong
 
 ![link2](https://github.com/Sushmas10/1stpro/blob/main/bts1.jpg)
 
+|SL.NO|Names|Year of Birth|
+|-----|-----|-------------|
+|1|Jin|1992|
+|2|Namjoon|1994|
+|3|Suga|1993|
+|4|Jhope|1994|
+|5|Jimin|1995|
+|6|V|1995|
+|7|JK|1997|
+
